@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {"title": "Fluent Python", "author_name": ["Luciano Ramalho"], "first_publish_year": 2015},
+    {"title": "Automate the Boring Stuff with Python", "author_name": ["Al Sweigart"], "first_publish_year": 2015},
+    {"title": "Python Crash Course", "author_name": ["Eric Matthes"], "first_publish_year": 2015},
+    {"title": "Learning Python", "author_name": ["Mark Lutz"], "first_publish_year": 1999},
+    {"title": "Effective Python", "author_name": ["Brett Slatkin"], "first_publish_year": 2015},
+    {"title": "Black Hat Python", "author_name": ["Justin Seitz"], "first_publish_year": 2014},
+    {"title": "Violent Python", "author_name": ["TJ O'Connor"], "first_publish_year": 2012},
+    {"title": "Untitled Draft", "first_publish_year": null}
+  ]
+}
