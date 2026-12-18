@@ -1,0 +1,14 @@
+Problem Statement – Assignment 3
+
+**Project Link:**  
+https://github.com/srihitha004/onlinetimetablegenerator_project
+
+**Why is this project challenging?**
+
+- **Timetable Allocation and Scheduling:** One of the major challenges was assigning subjects to different semesters, teachers and available time slots. Each subject needed to be scheduled properly without overlapping with another class. It required careful handling of the scheduling logic to make sure that the same teacher was not assigned to two classes during the same period.
+
+- **Managing Scheduling Conflicts:** Another challenging part was checking the availability of teachers and already occupied timetable slots before assigning a subject. I had to consider different conditions, such as the number of classes required for each subject, avoiding repeated subject allocations on the same day and handling practical sessions separately from theory classes.
+
+- **Database Design and Data Management:** Designing the database to maintain information about subjects, teachers, classrooms and semester-wise timetables was also challenging. Establishing proper relationships between the records and ensuring that generated timetable details were saved and displayed correctly required careful database management.
+
+**Overall,** the project was challenging because it involved combining scheduling logic, availability checks and database operations to generate an organized timetable and reduce manual scheduling work.
